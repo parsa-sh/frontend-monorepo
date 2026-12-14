@@ -23,28 +23,46 @@ function App() {
                <img src={viteLogo} className="vite" alt="Vite logo" />
             </div>
             <div>
-               <h1>Get started</h1>
+               <h1>Turborepo Frontend</h1>
                <p>
-                  Edit <code>src/App.tsx</code> and save to test{" "}
-                  <code>HMR</code>
+                  This app is using Turborepo to manage multiple packages and
+                  applications in a single repository with shared UI components.
                </p>
             </div>
-            <button
-               type="button"
-               className="counter"
-               onClick={() => setCount((count) => count + 1)}
-            >
-               Count Number is {count}
-            </button>
+            <Button onClick={() => setCount((count) => count + 1)}>
+               Count number is {count}
+            </Button>
          </section>
 
          <div className="ticks"></div>
 
          <section id="next-steps">
-            <div style={{ display: "flex", gap: "12px", padding: "24px" ,justifyContent: "center"}}>
-               <Button variant="primary">Primary</Button>
-               <Button variant="secondary">Secondary</Button>
-               <Button variant="danger">Danger</Button>
+            <div
+               style={{
+                  display: "flex",
+                  gap: "12px",
+                  padding: "24px",
+                  justifyContent: "center",
+               }}
+            >
+               <Button
+                  variant="primary"
+                  onClick={() => alert("Shared Button with Primary variant")}
+               >
+                  Primary
+               </Button>
+               <Button
+                  variant="secondary"
+                  onClick={() => alert("Shared Button with Secondary variant")}
+               >
+                  Secondary
+               </Button>
+               <Button
+                  variant="danger"
+                  onClick={() => alert("Shared Button with Danger variant")}
+               >
+                  Danger
+               </Button>
                <Button disabled>Disabled</Button>
             </div>
          </section>
