@@ -1,0 +1,50 @@
+
+.ui-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+  
+  /* Primary */
+  .ui-button--primary {
+    background-color: #2563eb;
+    color: white;
+  }
+  
+  .ui-button--primary:hover:not(:disabled) {
+    background-color: #1d4ed8;
+  }
+  
+  /* Secondary */
+  .ui-button--secondary {
+    background-color: #e5e7eb;
+    color: #111827;
+  }
+  
+  .ui-button--secondary:hover:not(:disabled) {
+    background-color: #d1d5db;
+  }
+  
+  /* Danger */
+  .ui-button--danger {
+    background-color: #dc2626;
+    color: white;
+  }
+  
+  .ui-button--danger:hover:not(:disabled) {
+    background-color: #b91c1c;
+  }
+  
+  /* Disabled */
+  .ui-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  
