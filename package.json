@@ -9,6 +9,7 @@
         "lint": "turbo run lint"
     },
     "devDependencies": {
-        "turbo": "^2.11.14"
+        "turbo": "^2.11.14",
+        "vercel": "^69.1.0"
     }
 }
