@@ -1,5 +1,5 @@
 
-cat > .gitignore <<'EOF'
+
 # Dependencies
 node_modules/
 
@@ -29,7 +29,3 @@ Thumbs.db
 # Editor
 .vscode/
 .idea/
-EOF
-
-# Turborepo
-.turbo
