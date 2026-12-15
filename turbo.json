@@ -1,5 +1,6 @@
 {
   "$schema": "https://turborepo.dev/schema.json",
+  "globalEnv": ["DEPLOY_ENV"],
   "tasks": {
     "build": {
       "env": [
